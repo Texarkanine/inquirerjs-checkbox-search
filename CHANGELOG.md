@@ -1,5 +1,21 @@
 # Changelog
 
+## [3.0.2](https://github.com/Texarkanine/inquirerjs-checkbox-search/compare/v3.0.1...v3.0.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([80fcc6e](https://github.com/Texarkanine/inquirerjs-checkbox-search/commit/80fcc6e9a22c54aae6774fc7fbef462fafbdb8dc))
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([#208](https://github.com/Texarkanine/inquirerjs-checkbox-search/issues/208)) ([80fcc6e](https://github.com/Texarkanine/inquirerjs-checkbox-search/commit/80fcc6e9a22c54aae6774fc7fbef462fafbdb8dc))
+* **deps-dev:** bump eslint ([67822d7](https://github.com/Texarkanine/inquirerjs-checkbox-search/commit/67822d751b870893286940bd0c8783d1933eb11a))
+* **deps-dev:** bump eslint from 10.13.0 to 10.14.0 in the dev-deps-minor-patch group ([#203](https://github.com/Texarkanine/inquirerjs-checkbox-search/issues/203)) ([67822d7](https://github.com/Texarkanine/inquirerjs-checkbox-search/commit/67822d751b870893286940bd0c8783d1933eb11a))
+* **deps-dev:** bump the dev-deps-minor-patch group across 1 directory with 8 updates ([9f248d9](https://github.com/Texarkanine/inquirerjs-checkbox-search/commit/9f248d98592dace014564e8395e245de9b910fb4))
+* **deps-dev:** bump the dev-deps-minor-patch group across 1 directory with 8 updates ([#209](https://github.com/Texarkanine/inquirerjs-checkbox-search/issues/209)) ([9f248d9](https://github.com/Texarkanine/inquirerjs-checkbox-search/commit/9f248d98592dace014564e8395e245de9b910fb4))
+* **deps-dev:** bump the vitest group across 1 directory with 3 updates ([5a05012](https://github.com/Texarkanine/inquirerjs-checkbox-search/commit/5a05012c22c394a71e480567c24fc22e6616e634))
+* **deps-dev:** bump the vitest group across 1 directory with 3 updates ([#205](https://github.com/Texarkanine/inquirerjs-checkbox-search/issues/205)) ([5a05012](https://github.com/Texarkanine/inquirerjs-checkbox-search/commit/5a05012c22c394a71e480567c24fc22e6616e634))
+* **deps:** bump the deps-minor-patch group with 3 updates ([e1b8fca](https://github.com/Texarkanine/inquirerjs-checkbox-search/commit/e1b8fcabdd3d41a1d02a3a132b53aa47734f83cc))
+* **deps:** bump the deps-minor-patch group with 3 updates ([#206](https://github.com/Texarkanine/inquirerjs-checkbox-search/issues/206)) ([e1b8fca](https://github.com/Texarkanine/inquirerjs-checkbox-search/commit/e1b8fcabdd3d41a1d02a3a132b53aa47734f83cc))
+
 ## [3.0.1](https://github.com/Texarkanine/inquirerjs-checkbox-search/compare/v3.0.0...v3.0.1) (2026-11-04)
 
 
