@@ -269,7 +269,7 @@ ENTRY_CHARS = 280
 WAKE_LINES = 32
 CLI_NAME = "summem"
 AGENT_BIN = ".summem/summem"
-__version__ = "0.14.0"  # x-release-please-version
+__version__ = "0.15.0"  # x-release-please-version
 
 
 def agent_invoke() -> str:
@@ -343,7 +343,7 @@ def resolve_parent(cwd, path_arg=None):
     existing directory is the walk start. Any other path, including a missing
     file, walks from its parent. Walk toward the git root and take the first
     `is_store`. If none, return the git root. Raise ValueError if there is no
-    repository or the chosen store resolves outside it.
+    repository or the chosen store's `.summem` is in a different one.
     """
     origin = Path(cwd).resolve()
     if path_arg is not None:
@@ -357,7 +357,11 @@ def resolve_parent(cwd, path_arg=None):
             break
         if candidate == root:
             break
-    if not (parent / ".summem").resolve().is_relative_to(root):
+    try:
+        store_root = find_store_parent((parent / ".summem").resolve())
+    except ValueError:
+        store_root = None
+    if store_root != root:
         raise ValueError(f"store is not in this repository: `{_root_path(parent, root)}`")
     return parent
 
