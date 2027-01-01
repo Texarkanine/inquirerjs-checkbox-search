@@ -94,7 +94,7 @@
   "dependencies": {
     "@inquirer/core": "^12.0.1",
     "@inquirer/figures": "^2.0.8",
-    "@inquirer/type": "^4.1.0",
+    "@inquirer/type": "^5.1.1",
     "ansi-escapes": "^7.0.0",
     "fast-wrap-ansi": "^0.2.2",
     "yoctocolors-cjs": "^2.1.2"
